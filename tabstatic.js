@@ -1,6 +1,6 @@
 const readline = require('readline');
 
-const rl = readline.createInterface({
+const read = readline.createInterface({
     input: process.stdin,
     output: process.stdout
 });
@@ -14,7 +14,7 @@ console.log(`Ce programme vous permet d'insérer ${tabstatic.length} nombres et 
 function demanderNombres() {
 
     if (compteur < tabstatic.length) {
-        rl.question(`Nombre ${compteur + 1} : `, (response) => {
+        read.question(`Nombre ${compteur + 1} : `, (response) => {
 
             let number = parseInt(response);
 
@@ -45,7 +45,7 @@ function demanderNombres() {
 
         console.log("La moyenne des valeurs du tableau est:", moy);
 
-        rl.close();
+        read.close();
     }
 }
 

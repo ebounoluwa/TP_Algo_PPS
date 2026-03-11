@@ -49,11 +49,15 @@ function demanderNombres() {
 
         let sum = tabdynamic.reduce((accumulator, currentValue) => accumulator + currentValue, initialValue);
 
+        let moy = sum/tabdynamic.length;
+
         console.log("Les nombres saisis sont :", tabdynamic);
 
         console.log("La valeur des nombres a l'indice 1 et 2 sont respectivement:", tabdynamic[1], "et", tabdynamic[2] );
 
         console.log("La somme des valeurs du tableau est:", sum);
+
+        console.log("La moyenne du tableau est:", moy);
 
         rl.close();
 

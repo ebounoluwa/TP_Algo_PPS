@@ -8,7 +8,6 @@ const rl = readline.createInterface({
 const tabstatic = new Array(9);
 let compteur = 0;
 const initialValue = 0;
-let sum;
 
 console.log(`Ce programme vous permet d'insérer ${tabstatic.length} nombres et de les afficher`);
 
@@ -34,13 +33,17 @@ function demanderNombres() {
         });
 
     } else {
-        sum = tabstatic.reduce((accumulator, currentValue) => accumulator + currentValue, initialValue)
+        let sum = tabstatic.reduce((accumulator, currentValue) => accumulator + currentValue, initialValue)
+
+        let moy = sum/tabstatic.length;
 
         console.log("Les nombres saisis sont :", tabstatic);
 
         console.log("La valeur a l'indice 2 est:", tabstatic[2]);
 
         console.log("La somme des nombres saisie est:", sum);
+
+        console.log("La moyenne des valeurs du tableau est:", moy);
 
         rl.close();
     }

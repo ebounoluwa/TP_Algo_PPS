@@ -8,7 +8,7 @@ const read = readline.createInterface({
 let numbers = [];
 let target;
 
-// 1️⃣ Demander les nombres
+//  Demander les nombres
 function askNumbers() {
     read.question("Entre un nombre (ou 'n' pour arrêter) : ", (res) => {
 
@@ -32,7 +32,7 @@ function askNumbers() {
     });
 }
 
-// 2️⃣ Demander le target
+//  Demander le target
 function askTarget() {
     read.question("Entre le target : ", (res) => {
 
@@ -48,7 +48,7 @@ function askTarget() {
     });
 }
 
-// 3️⃣ Trouver les indices (algorithme simple)
+// Trouver les indices
 function findIndexes() {
     let result = [];
 

@@ -55,6 +55,11 @@ class ProfilEtendu extends Profil{
             ...this.infos()
         }
     }
+
+    // Polymorphisme
+    avoirAge() {
+        return super.avoirAge() + 1;
+    }
 }
 
 
